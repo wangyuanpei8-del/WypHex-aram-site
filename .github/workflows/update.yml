@@ -1,6 +1,6 @@
 name: 自动更新
 
-# 每 6 小时检查一次 AramHex 公开数据（github.com/czgreat/aramhex-data）和 arammayhem 推荐组合（arammayhem.com/data），有变化才生成网页数据并提交。
+# 每天检查一次（北京时间 10:25） AramHex 公开数据（github.com/czgreat/aramhex-data）和 arammayhem 推荐组合（arammayhem.com/data），有变化才生成网页数据并提交。
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ on:
       - 'scripts/build-data.mjs'
       - 'scripts/fetch-descriptions.mjs'
   schedule:
-    - cron: '25 */6 * * *'
+    - cron: '25 2 * * *'
   workflow_dispatch:
     inputs:
       icons:
