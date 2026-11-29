@@ -39,12 +39,12 @@
 
 ## 更新与发布
 
-`.github/workflows/update.yml` 每 6 小时运行一次，也可在 GitHub Actions 中手动执行“自动更新”：
+`.github/workflows/update.yml` 每天运行一次（北京时间 10:25），也可在 GitHub Actions 中手动执行“自动更新”：
 
 1. `fetch-aramhex.mjs` 下载 AramHex 最新一期的几个公开 JSON 文件，整理成 `data/open/aramhex.json`；同一期已下载过就跳过。
 2. `fetch-arammayhem.mjs` 下载 arammayhem 推荐组合，整理成 `data/open/arammayhem-combos.json`；下载失败沿用上次的数据，不影响其他更新。
 3. `build-data.mjs` 生成 `data/data.js`；有数据的英雄少于 150 位时报错，不提交可能有问题的数据。`fetch-descriptions.mjs` 更新海克斯效果说明。
-4. 数据有变化时补齐图标并提交，随后生成单文件版，上传到该次运行的 Artifacts（保留 90 天）。
+4. 数据有变化时补齐图标并提交。
 
 GitHub Pages 发布 `main` 分支。更改交互或样式时，同时更新 `index.html` 的静态资源版本参数，避免浏览器使用旧缓存。
 
@@ -58,10 +58,9 @@ GitHub Pages 发布 `main` 分支。更改交互或样式时，同时更新 `ind
 node scripts/fetch-aramhex.mjs
 node scripts/fetch-arammayhem.mjs
 node scripts/build-data.mjs
-node scripts/build-standalone.mjs
 ```
 
-双击 `index.html` 或启动静态服务器预览。单文件版位于 `dist/hexaram.html`，可离线打开；`dist/` 不提交到仓库。
+双击 `index.html` 或启动静态服务器预览。
 
 ## 文件
 
@@ -82,7 +81,6 @@ node scripts/build-standalone.mjs
 | `scripts/fetch-arammayhem.mjs` | 下载 arammayhem 推荐组合 |
 | `scripts/build-data.mjs` | 生成网页数据 |
 | `scripts/fetch-icons.mjs` | 补齐图标 |
-| `scripts/build-standalone.mjs` | 生成离线单文件版 |
 | `scripts/update-readme.mjs` | 维护 README 顶部的更新记录 |
 
 新英雄需要在 `data/heroes.json` 中补上对应的英文标识与中文资料。

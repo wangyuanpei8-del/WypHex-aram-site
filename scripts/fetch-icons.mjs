@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * 下载英雄头像、装备图标、海克斯图标到 assets/icons/，并生成 data/icons.js（名称 → 本地图片路径）。
- * 网页优先使用这些本地图片；scripts/build-standalone.mjs 打包单文件版时会把它们直接嵌进去。
+ * 网页优先使用这些本地图片。
  *
  * 数据来源：
  *   英雄头像   腾讯 game.gtimg.cn，失败换 Data Dragon
