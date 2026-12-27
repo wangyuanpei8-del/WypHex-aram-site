@@ -377,6 +377,17 @@
    "champ": "AurelionSol",
    "champZh": "铸星龙王",
    "augs": [
+    "术士果汁盒"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/aurelionsol-warlock-juicebox/"
+  },
+  {
+   "champ": "AurelionSol",
+   "champZh": "铸星龙王",
+   "augs": [
     "炼狱导管",
     "祖母的辣椒油",
     "面包和奶酪"
@@ -585,6 +596,17 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/belveth-slow-and-steady-895/"
+  },
+  {
+   "champ": "Belveth",
+   "champZh": "虚空女皇",
+   "augs": [
+    "将他们放倒倒倒"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/belveth-take-em-down-down-down/"
   },
   {
    "champ": "Belveth",
@@ -918,6 +940,17 @@
    "champ": "Cassiopeia",
    "champZh": "魔蛇之拥",
    "augs": [
+    "术士果汁盒"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/cassiopeia-warlock-juicebox/"
+  },
+  {
+   "champ": "Cassiopeia",
+   "champZh": "魔蛇之拥",
+   "augs": [
     "残忍"
    ],
    "types": [],
@@ -1108,6 +1141,18 @@
     "god"
    ],
    "url": "https://arammayhem.com/zh-cn/combo/draven-spin-to-win/"
+  },
+  {
+   "champ": "Draven",
+   "champZh": "荣耀行刑官",
+   "augs": [
+    "珠光手镯",
+    "珠光护手"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/draven-jeweled-bracelet/"
   },
   {
    "champ": "Draven",
@@ -2509,6 +2554,17 @@
    "champ": "Jayce",
    "champZh": "未来守护者",
    "augs": [
+    "单曲红人"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/jayce-one-hit-wonder/"
+  },
+  {
+   "champ": "Jayce",
+   "champZh": "未来守护者",
+   "augs": [
     "珠光护手",
     "一板一眼",
     "老练狙神",
@@ -2548,6 +2604,17 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/kaisa-critical-healing-1125/"
+  },
+  {
+   "champ": "Kaisa",
+   "champZh": "虚空之女",
+   "augs": [
+    "小蜜蜂！！！"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/kaisa-bees/"
   },
   {
    "champ": "Kaisa",
@@ -2822,6 +2889,17 @@
    "champ": "Katarina",
    "champZh": "不祥之刃",
    "augs": [
+    "将他们放倒倒倒"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/katarina-take-em-down-down-down/"
+  },
+  {
+   "champ": "Katarina",
+   "champZh": "不祥之刃",
+   "augs": [
     "扳机炼狱"
    ],
    "types": [],
@@ -3075,6 +3153,17 @@
    "url": "https://arammayhem.com/zh-cn/combo/kennen-adapt-827/"
   },
   {
+   "champ": "Kennen",
+   "champZh": "狂暴之心",
+   "augs": [
+    "终极循环往复"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/kennen-ultimate-recursion/"
+  },
+  {
    "champ": "Khazix",
    "champZh": "虚空掠夺者",
    "augs": [
@@ -3085,6 +3174,17 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/khazix-upgrade-hubris-902/"
+  },
+  {
+   "champ": "Khazix",
+   "champZh": "虚空掠夺者",
+   "augs": [
+    "牙仙子"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/khazix-tooth-fairy/"
   },
   {
    "champ": "Kindred",
@@ -3354,6 +3454,18 @@
     "strong"
    ],
    "url": "https://arammayhem.com/zh-cn/combo/lucian-vulnerability/"
+  },
+  {
+   "champ": "Lucian",
+   "champZh": "圣枪游侠",
+   "augs": [
+    "珠光手镯",
+    "珠光护手"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/lucian-jeweled-bracelet/"
   },
   {
    "champ": "Lucian",
@@ -3747,6 +3859,17 @@
     "strong"
    ],
    "url": "https://arammayhem.com/zh-cn/combo/missfortune-quest-wooglets-witchcap/"
+  },
+  {
+   "champ": "MissFortune",
+   "champZh": "赏金猎人",
+   "augs": [
+    "大法师"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/missfortune-archmage/"
   },
   {
    "champ": "MissFortune",
@@ -4161,6 +4284,17 @@
     "trap"
    ],
    "url": "https://arammayhem.com/zh-cn/combo/nunu-overflow/"
+  },
+  {
+   "champ": "Olaf",
+   "champZh": "狂战士",
+   "augs": [
+    "屹立不倒"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/olaf-still-here/"
   },
   {
    "champ": "Ornn",
@@ -5965,6 +6099,17 @@
    "champ": "Tryndamere",
    "champZh": "蛮族之王",
    "augs": [
+    "屹立不倒"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/tryndamere-still-here/"
+  },
+  {
+   "champ": "Tryndamere",
+   "champZh": "蛮族之王",
+   "augs": [
     "巨人杀手",
     "双刀流",
     "小丑学院",
@@ -6275,6 +6420,17 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/urgot-tap-dancer-1136/"
+  },
+  {
+   "champ": "Varus",
+   "champZh": "惩戒之箭",
+   "augs": [
+    "小蜜蜂！！！"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/varus-bees/"
   },
   {
    "champ": "Varus",
@@ -7156,6 +7312,17 @@
    "champ": "Zed",
    "champZh": "影流之主",
    "augs": [
+    "牙仙子"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/zed-tooth-fairy/"
+  },
+  {
+   "champ": "Zed",
+   "champZh": "影流之主",
+   "augs": [
     "虚幻武器"
    ],
    "types": [
@@ -7263,6 +7430,17 @@
    "champ": "Zilean",
    "champZh": "时光守护者",
    "augs": [
+    "大法师"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/zilean-archmage/"
+  },
+  {
+   "champ": "Zilean",
+   "champZh": "时光守护者",
+   "augs": [
     "由心及物",
     "海洋龙魂",
     "霸符兄弟",
@@ -7304,6 +7482,17 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/zoe-snowball-upgrade-749/"
+  },
+  {
+   "champ": "Zoe",
+   "champZh": "暮光星灵",
+   "augs": [
+    "单曲红人"
+   ],
+   "types": [
+    "strong"
+   ],
+   "url": "https://arammayhem.com/zh-cn/combo/zoe-one-hit-wonder/"
   },
   {
    "champ": "Zoe",
