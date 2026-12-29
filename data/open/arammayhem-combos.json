@@ -42,17 +42,6 @@
    "champ": "Akali",
    "champZh": "离群之刺",
    "augs": [
-    "最万用的瞄准镜"
-   ],
-   "types": [
-    "entertainment"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/akali-scopiest-weapons/"
-  },
-  {
-   "champ": "Akali",
-   "champZh": "离群之刺",
-   "augs": [
     "狂热者",
     "一板一眼",
     "物理转魔法",
@@ -106,18 +95,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/alistar-courage-of-the-colossus-821/"
-  },
-  {
-   "champ": "Alistar",
-   "champZh": "牛头酋长",
-   "augs": [
-    "无限循环往复",
-    "由心及物",
-    "海洋龙魂",
-    "缩小引擎"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/alistar-infinite-recursion-819/"
   },
   {
    "champ": "Alistar",
@@ -399,16 +376,6 @@
    "champ": "AurelionSol",
    "champZh": "铸星龙王",
    "augs": [
-    "由心及物",
-    "海洋龙魂"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/aurelionsol-mind-to-matter-947/"
-  },
-  {
-   "champ": "AurelionSol",
-   "champZh": "铸星龙王",
-   "augs": [
     "缩小引擎",
     "超凡邪恶",
     "无限循环往复",
@@ -679,34 +646,12 @@
    "champ": "Blitzcrank",
    "champZh": "蒸汽机器人",
    "augs": [
-    "由心及物",
-    "海洋龙魂",
-    "尤里卡"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/blitzcrank-mind-to-matter-970/"
-  },
-  {
-   "champ": "Blitzcrank",
-   "champZh": "蒸汽机器人",
-   "augs": [
     "秘术冲拳",
     "尤里卡",
     "吞噬灵魂"
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/blitzcrank-mystic-punch-1012/"
-  },
-  {
-   "champ": "Blitzcrank",
-   "champZh": "蒸汽机器人",
-   "augs": [
-    "虚幻武器"
-   ],
-   "types": [
-    "entertainment"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/blitzcrank-ethereal-weapon/"
   },
   {
    "champ": "Blitzcrank",
@@ -1059,17 +1004,6 @@
    "champ": "Darius",
    "champZh": "诺克萨斯之手",
    "augs": [
-    "台风"
-   ],
-   "types": [
-    "blackTech"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/darius-typhoon/"
-  },
-  {
-   "champ": "Darius",
-   "champZh": "诺克萨斯之手",
-   "augs": [
     "回归基本功",
     "罪恶快感",
     "更万用的瞄准镜"
@@ -1099,17 +1033,6 @@
     "trap"
    ],
    "url": "https://arammayhem.com/zh-cn/combo/darius-fan-the-hammer/"
-  },
-  {
-   "champ": "Diana",
-   "champZh": "皎月女神",
-   "augs": [
-    "会心治疗"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/diana-critical-healing/"
   },
   {
    "champ": "Diana",
@@ -1602,17 +1525,6 @@
    "champ": "Fizz",
    "champZh": "潮汐海灵",
    "augs": [
-    "炼狱导管"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/fizz-infernal-conduit/"
-  },
-  {
-   "champ": "Fizz",
-   "champZh": "潮汐海灵",
-   "augs": [
     "虚空裂隙"
    ],
    "types": [],
@@ -1703,17 +1615,6 @@
    "champ": "Gangplank",
    "champZh": "海洋之灾",
    "augs": [
-    "唯快不破"
-   ],
-   "types": [
-    "god"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/gangplank-dont-blink/"
-  },
-  {
-   "champ": "Gangplank",
-   "champZh": "海洋之灾",
-   "augs": [
     "唯快不破",
     "升级：无尽之刃",
     "回归基本功",
@@ -1771,17 +1672,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/gangplank-mystic-punch-796/"
-  },
-  {
-   "champ": "Gangplank",
-   "champZh": "海洋之灾",
-   "augs": [
-    "虚幻武器"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/gangplank-ethereal-weapon/"
   },
   {
    "champ": "Garen",
@@ -2349,17 +2239,6 @@
    "champ": "Illaoi",
    "champZh": "海兽祭司",
    "augs": [
-    "玻璃大炮"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/illaoi-glass-cannon/"
-  },
-  {
-   "champ": "Illaoi",
-   "champZh": "海兽祭司",
-   "augs": [
     "虚幻武器"
    ],
    "types": [
@@ -2665,17 +2544,6 @@
    "champ": "Kalista",
    "champZh": "复仇之矛",
    "augs": [
-    "全凭身法"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/kalista-dashing/"
-  },
-  {
-   "champ": "Kalista",
-   "champZh": "复仇之矛",
-   "augs": [
     "暗影疾奔"
    ],
    "types": [
@@ -2791,16 +2659,6 @@
    "champ": "Karthus",
    "champZh": "死亡颂唱者",
    "augs": [
-    "由心及物",
-    "海洋龙魂"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/karthus-mind-to-matter-770/"
-  },
-  {
-   "champ": "Karthus",
-   "champZh": "死亡颂唱者",
-   "augs": [
     "终极刷新"
    ],
    "types": [
@@ -2909,26 +2767,6 @@
    "champ": "Katarina",
    "champZh": "不祥之刃",
    "augs": [
-    "易损"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/katarina-vulnerability/"
-  },
-  {
-   "champ": "Katarina",
-   "champZh": "不祥之刃",
-   "augs": [
-    "灵巧"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/katarina-deft/"
-  },
-  {
-   "champ": "Katarina",
-   "champZh": "不祥之刃",
-   "augs": [
     "物法皆修"
    ],
    "types": [
@@ -3030,17 +2868,6 @@
     "trap"
    ],
    "url": "https://arammayhem.com/zh-cn/combo/kayle-draw-your-sword/"
-  },
-  {
-   "champ": "Kayle",
-   "champZh": "正义天使",
-   "augs": [
-    "炼狱导管"
-   ],
-   "types": [
-    "blackTech"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/kayle-infernal-conduit/"
   },
   {
    "champ": "Kayle",
@@ -3333,17 +3160,6 @@
    "url": "https://arammayhem.com/zh-cn/combo/leona-cruelty-755/"
   },
   {
-   "champ": "Leona",
-   "champZh": "曙光女神",
-   "augs": [
-    "炼狱导管"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/leona-infernal-conduit/"
-  },
-  {
    "champ": "Lillia",
    "champZh": "含羞蓓蕾",
    "augs": [
@@ -3411,17 +3227,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/lillia-void-rift-1097/"
-  },
-  {
-   "champ": "Lissandra",
-   "champZh": "冰霜女巫",
-   "augs": [
-    "唯快不破"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/lissandra-dont-blink/"
   },
   {
    "champ": "Lissandra",
@@ -3553,17 +3358,6 @@
    "champ": "Lux",
    "champZh": "光辉女郎",
    "augs": [
-    "虚幻武器"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/lux-ethereal-weapon/"
-  },
-  {
-   "champ": "Lux",
-   "champZh": "光辉女郎",
-   "augs": [
     "虚幻武器",
     "珠光护手",
     "魔法飞弹",
@@ -3628,17 +3422,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/maokai-courage-of-the-colossus-708/"
-  },
-  {
-   "champ": "Maokai",
-   "champZh": "扭曲树精",
-   "augs": [
-    "死亡之环"
-   ],
-   "types": [
-    "god"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/maokai-circle-of-death/"
   },
   {
    "champ": "Maokai",
@@ -3721,17 +3504,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/masteryi-celestial-body-1044/"
-  },
-  {
-   "champ": "MasterYi",
-   "champZh": "无极剑圣",
-   "augs": [
-    "死亡之环"
-   ],
-   "types": [
-    "entertainment"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/masteryi-circle-of-death/"
   },
   {
    "champ": "MasterYi",
@@ -3899,20 +3671,6 @@
    "champ": "MissFortune",
    "champZh": "赏金猎人",
    "augs": [
-    "由心及物",
-    "海洋龙魂",
-    "尤里卡",
-    "无限循环往复",
-    "缩小引擎",
-    "冰寒"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/missfortune-mind-to-matter-925/"
-  },
-  {
-   "champ": "MissFortune",
-   "champZh": "赏金猎人",
-   "augs": [
     "老练狙神"
    ],
    "types": [
@@ -3974,17 +3732,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/mordekaiser-grandmas-chili-oil-1124/"
-  },
-  {
-   "champ": "Mordekaiser",
-   "champZh": "铁铠冥魂",
-   "augs": [
-    "蛋白粉奶昔"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/mordekaiser-protein-shake/"
   },
   {
    "champ": "Morgana",
@@ -4054,17 +3801,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/naafiri-triggered-inferno-842/"
-  },
-  {
-   "champ": "Naafiri",
-   "champZh": "百裂冥犬",
-   "augs": [
-    "炼狱导管"
-   ],
-   "types": [
-    "god"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/naafiri-infernal-conduit/"
   },
   {
    "champ": "Naafiri",
@@ -4419,18 +4155,6 @@
    "url": "https://arammayhem.com/zh-cn/combo/pyke-shrink-engine-968/"
   },
   {
-   "champ": "Qiyana",
-   "champZh": "元素女皇",
-   "augs": [
-    "注魔",
-    "海洋龙魂",
-    "全凭身法",
-    "缩小引擎"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/qiyana-juiced-622/"
-  },
-  {
    "champ": "Quinn",
    "champZh": "德玛西亚之翼",
    "augs": [
@@ -4732,17 +4456,6 @@
    "champ": "Rumble",
    "champZh": "机械公敌",
    "augs": [
-    "易损"
-   ],
-   "types": [
-    "god"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/rumble-vulnerability/"
-  },
-  {
-   "champ": "Rumble",
-   "champZh": "机械公敌",
-   "augs": [
     "珠光护手",
     "易损",
     "巨人杀手",
@@ -4821,17 +4534,6 @@
    "champ": "Ryze",
    "champZh": "符文法师",
    "augs": [
-    "物理转魔法"
-   ],
-   "types": [
-    "god"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/ryze-adapt/"
-  },
-  {
-   "champ": "Ryze",
-   "champZh": "符文法师",
-   "augs": [
     "物理转魔法",
     "由心及物",
     "坦克引擎",
@@ -4862,29 +4564,6 @@
     "god"
    ],
    "url": "https://arammayhem.com/zh-cn/combo/ryze-mind-to-matter/"
-  },
-  {
-   "champ": "Ryze",
-   "champZh": "符文法师",
-   "augs": [
-    "由心及物",
-    "溢流",
-    "无限循环往复",
-    "尤里卡"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/ryze-mind-to-matter-866/"
-  },
-  {
-   "champ": "Ryze",
-   "champZh": "符文法师",
-   "augs": [
-    "终极刷新"
-   ],
-   "types": [
-    "entertainment"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/ryze-ultimate-revolution/"
   },
   {
    "champ": "Ryze",
@@ -4941,17 +4620,6 @@
     "trap"
    ],
    "url": "https://arammayhem.com/zh-cn/combo/samira-vulnerability/"
-  },
-  {
-   "champ": "Samira",
-   "champZh": "沙漠玫瑰",
-   "augs": [
-    "虚幻武器"
-   ],
-   "types": [
-    "god"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/samira-ethereal-weapon/"
   },
   {
    "champ": "Sejuani",
@@ -5040,17 +4708,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/senna-master-of-duality-987/"
-  },
-  {
-   "champ": "Senna",
-   "champZh": "涤魂圣枪",
-   "augs": [
-    "虚幻武器"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/senna-ethereal-weapon/"
   },
   {
    "champ": "Senna",
@@ -5226,17 +4883,6 @@
     "trap"
    ],
    "url": "https://arammayhem.com/zh-cn/combo/shaco-vampirism/"
-  },
-  {
-   "champ": "Shaco",
-   "champZh": "恶魔小丑",
-   "augs": [
-    "唯快不破"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/shaco-dont-blink/"
   },
   {
    "champ": "Shaco",
@@ -5789,17 +5435,6 @@
    "champ": "Syndra",
    "champZh": "暗黑元首",
    "augs": [
-    "残忍"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/syndra-cruelty/"
-  },
-  {
-   "champ": "Syndra",
-   "champZh": "暗黑元首",
-   "augs": [
     "珠光护手",
     "易损",
     "魔法飞弹",
@@ -5876,17 +5511,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/tahmkench-fan-the-hammer-784/"
-  },
-  {
-   "champ": "Talon",
-   "champZh": "刀锋之影",
-   "augs": [
-    "虚幻武器"
-   ],
-   "types": [
-    "strong"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/talon-ethereal-weapon/"
   },
   {
    "champ": "Talon",
@@ -6073,17 +5697,6 @@
    "url": "https://arammayhem.com/zh-cn/combo/trundle-cruelty-1106/"
   },
   {
-   "champ": "Trundle",
-   "champZh": "巨魔之王",
-   "augs": [
-    "老练狙神"
-   ],
-   "types": [
-    "entertainment"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/trundle-skilled-sniper/"
-  },
-  {
    "champ": "Tryndamere",
    "champZh": "蛮族之王",
    "augs": [
@@ -6224,17 +5837,6 @@
     "strong"
    ],
    "url": "https://arammayhem.com/zh-cn/combo/twitch-marksmage/"
-  },
-  {
-   "champ": "Twitch",
-   "champZh": "瘟疫之源",
-   "augs": [
-    "精怪魔法"
-   ],
-   "types": [
-    "god"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/twitch-fey-magic/"
   },
   {
    "champ": "Twitch",
@@ -6513,17 +6115,6 @@
    "champ": "Vayne",
    "champZh": "暗夜猎手",
    "augs": [
-    "虚幻武器"
-   ],
-   "types": [
-    "blackTech"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/vayne-ethereal-weapon/"
-  },
-  {
-   "champ": "Vayne",
-   "champZh": "暗夜猎手",
-   "augs": [
     "蛋白粉奶昔",
     "接二连三",
     "急救用具"
@@ -6718,17 +6309,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/vladimir-circle-of-death-832/"
-  },
-  {
-   "champ": "Vladimir",
-   "champZh": "猩红收割者",
-   "augs": [
-    "炼狱导管"
-   ],
-   "types": [
-    "god"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/vladimir-infernal-conduit/"
   },
   {
    "champ": "Vladimir",
@@ -7029,17 +6609,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/yone-slow-and-steady-668/"
-  },
-  {
-   "champ": "Yone",
-   "champZh": "封魔剑魂",
-   "augs": [
-    "会心治疗"
-   ],
-   "types": [
-    "god"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/yone-critical-healing/"
   },
   {
    "champ": "Yone",
@@ -7386,18 +6955,6 @@
    ],
    "types": [],
    "url": "https://arammayhem.com/zh-cn/combo/zeri-rabble-rousing-860/"
-  },
-  {
-   "champ": "Zeri",
-   "champZh": "祖安花火",
-   "augs": [
-    "精怪魔法"
-   ],
-   "types": [
-    "strong",
-    "blackTech"
-   ],
-   "url": "https://arammayhem.com/zh-cn/combo/zeri-fey-magic/"
   },
   {
    "champ": "Ziggs",
