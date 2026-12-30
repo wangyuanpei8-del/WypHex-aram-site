@@ -4499,60 +4499,12 @@
    "champ": "Ryze",
    "champZh": "符文法师",
    "augs": [
-    "任务：沃格勒特的巫师帽",
-    "由心及物",
-    "物理转魔法",
-    "坦克引擎"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/ryze-quest-wooglets-witchcap-1094/"
-  },
-  {
-   "champ": "Ryze",
-   "champZh": "符文法师",
-   "augs": [
-    "歌利亚巨人",
-    "坦克引擎",
-    "物理转魔法",
-    "科学狂人"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/ryze-goliath-1054/"
-  },
-  {
-   "champ": "Ryze",
-   "champZh": "符文法师",
-   "augs": [
     "溢流"
    ],
    "types": [
     "god"
    ],
    "url": "https://arammayhem.com/zh-cn/combo/ryze-overflow/"
-  },
-  {
-   "champ": "Ryze",
-   "champZh": "符文法师",
-   "augs": [
-    "物理转魔法",
-    "由心及物",
-    "坦克引擎",
-    "尤里卡"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/ryze-adapt-1093/"
-  },
-  {
-   "champ": "Ryze",
-   "champZh": "符文法师",
-   "augs": [
-    "物理转魔法",
-    "由心及物",
-    "歌利亚巨人",
-    "任务：沃格勒特的巫师帽"
-   ],
-   "types": [],
-   "url": "https://arammayhem.com/zh-cn/combo/ryze-adapt-865/"
   },
   {
    "champ": "Ryze",
